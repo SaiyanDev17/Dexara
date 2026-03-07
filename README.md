@@ -47,37 +47,6 @@ Dexara/
 
 ---
 
-## ⚙️ Getting Started
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) v18+
-- [MetaMask](https://metamask.io/) browser extension
-
-### 1. Clone the repo
-```bash
-git clone https://github.com/YOUR_USERNAME/Dexara.git
-cd Dexara/soliditymarketplace
-```
-
-### 2. Install dependencies
-```bash
-npm install
-```
-
-### 3. Set up environment
-```bash
-cp .env.example .env
-# Edit .env and paste your deployed contract address
-```
-
-### 4. Run locally
-```bash
-npm start
-```
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
----
-
 ## 📄 Smart Contract
 
 The `Dexara` contract (see [`contract.sol`](./contract.sol)) exposes:
